@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="description" content="Panel de control - Sistema de Autenticación" />
+    <title>Dashboard | Sistema de Autenticación</title>
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="../css/variables.css" />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+    <link rel="stylesheet" href="../css/dashboard.css" />
+
+    <!-- Scripts -->
+    <script src="../config.js"></script>
+    <script src="../javascript/utils.js"></script>
+    <script src="../javascript/almacenamiento.js"></script>
+    <script src="../javascript/autenticacion.js"></script>
+  </head>
+  <body>
+    <div class="contenedor">
+      <!-- Encabezado -->
+      <header class="encabezado">
+        <h1 class="tituloPagina">Dashboard</h1>
+        <nav class="navPrincipal">
+          <ul class="menuNav">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#perfil">Perfil</a></li>
+            <li><a href="#configuracion">Configuración</a></li>
+            <li><button id="botonCerrarSesion" class="botonLogout">Cerrar Sesión</button></li>
+          </ul>
+        </nav>
+      </header>
+
+      <!-- Contenido Principal -->
+      <main class="contenidoPrincipal">
+        <section class="bienvenida">
+          <h2>Bienvenido, <span id="nombreUsuario">Usuario</span>!</h2>
+          <p>Has iniciado sesión exitosamente en el sistema.</p>
+        </section>
+
+        <!-- Información del Usuario -->
+        <section class="seccionUsuario" id="seccionUsuario">
+          <h3>Información de tu Cuenta</h3>
+          <div class="tarjetaInfo">
+            <p>
+              <strong>Correo:</strong> <span id="emailUsuario">-</span>
+            </p>
+            <p>
+              <strong>Última conexión:</strong> <span id="ultimaConexion">-</span>
+            </p>
+          </div>
+        </section>
+
+        <!-- Área vacía para contenido futuro -->
+        <section class="seccionFutura">
+          <h3>Próximas Funcionalidades</h3>
+          <p>Aquí irá más contenido según necesites.</p>
+        </section>
+      </main>
+
+      <!-- Pie de página -->
+      <footer class="piePagina">
+        <p>&copy; 2026 Sistema de Autenticación. Todos los derechos reservados </p>
+      </footer>
+    </div>
+  </body>
+</html>

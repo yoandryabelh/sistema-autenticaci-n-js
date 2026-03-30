@@ -1,0 +1,196 @@
+/**Estilos Globales
+ * Base compartida para todas las páginas del sistema
+ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+}
+
+/* Contenedores de autenticacion compartidos entre acceder y crear cuenta */
+
+.contenedorAuth {
+    width: 100%;
+    max-width: 450px;
+    margin: 0 auto;
+}
+
+.tarjetaAuth {
+    background: white;
+    border-radius: 1.5rem;
+    padding: 2rem;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    animation: aparecer 0.5s ease-out;
+}
+
+/*ENCABEZADO*/
+
+.encabezadoAuth {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.tituloAuth {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #1a202c;
+    margin-bottom: 0.5rem;
+}
+
+.subtituloAuth {
+    font-size: 0.875rem;
+    color: #718096;
+}
+
+/*FORMULARIO */
+
+.formularioAuth {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+/* Grupo de campo */
+.campoGrupo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.campoEtiqueta {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #4a5568;
+}
+
+.campoInput {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 0.5rem;
+    transition: all 0.2s ease;
+    font-family: inherit;
+}
+
+.campoInput:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+/* Campos con validación */
+
+.campoValido {
+    border-color: #48bb78;
+}
+
+.campoInvalido {
+    border-color: #f56565;
+}
+
+/* Mensajes de error de campo */
+
+.campoError {
+    font-size: 0.75rem;
+    color: #f56565;
+    display: none;
+}
+
+/*Botones*/
+
+.botonPrimario {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 0.875rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-family: inherit;
+}
+
+.botonPrimario:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.botonPrimario:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+.botonPrimario:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/*Mensajes globales*/
+
+.mensajeGlobal {
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+    text-align: center;
+    display: none;
+    margin-top: 0.5rem;
+}
+
+.mensajeError {
+    background-color: #fff5f5;
+    color: #c53030;
+    border: 1px solid #fed7d7;
+    display: block;
+}
+
+.mensajeExito {
+    background-color: #f0fff4;
+    color: #276749;
+    border: 1px solid #c6f6d5;
+    display: block;
+}
+
+/* Animaciones */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Diseño adaptable */
+
+@media (max-width: 480px) {
+    .tarjetaAuth {
+        padding: 1.5rem;
+    }
+    
+    .tituloAuth {
+        font-size: 1.5rem;
+    }
+    
+    .campoInput {
+        padding: 0.625rem 0.875rem;
+    }
+}

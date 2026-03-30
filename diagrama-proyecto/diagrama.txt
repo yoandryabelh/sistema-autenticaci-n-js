@@ -1,0 +1,19 @@
+auth-system/
+├── index.html              # Página principal (redirige según sesión)
+├── login.html              # Inicio de sesión
+├── crearCuenta.html        # Registro de nuevos usuarios
+├── dashboard.html          # Área protegida (solo con sesión activa)
+├── css/
+│   ├── styles.css          # Estilos globales
+│   ├── auth.css            # Estilos específicos de login/signup
+│   └── dashboard.css       # Estilos del dashboard
+├── js/
+│   ├── auth.js             # Lógica de autenticación (login, logout, signup)
+│   ├── validation.js       # Validaciones de formularios
+│   ├── ui.js               # Feedback visual, loading, errores
+│   ├── storage.js          # Manejo de usuarios y sesión en localStorage
+│   └── guard.js            # Protección de rutas (redirecciones)
+├── assets/
+│   ├── icons/              # Iconos (ojo, loading, etc.)
+│   └── images/             # Imágenes del proyecto
+└── README.md               # Documentación del proyecto

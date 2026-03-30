@@ -1,0 +1,153 @@
+/* Estilos específicos para el Dashboard */
+
+/* Contenedor principal del dashboard */
+.contenedor {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: var(--spacing-md);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Encabezado y Navegación */
+.encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--spacing-md) 0;
+    border-bottom: 1px solid var(--color-gris-200);
+    margin-bottom: var(--spacing-xl);
+}
+
+.tituloPagina {
+    font-size: var(--font-size-2xl);
+    color: var(--color-primario-oscuro);
+    margin: 0;
+}
+
+.navPrincipal {
+    display: flex;
+}
+
+.menuNav {
+    list-style: none;
+    display: flex;
+    gap: var(--spacing-lg);
+    align-items: center;
+    margin: 0;
+}
+
+.menuNav a {
+    color: var(--color-gris-600);
+    font-weight: var(--font-weight-medium);
+    text-decoration: none;
+    transition: color var(--transition-fast);
+}
+
+.menuNav a:hover {
+    color: var(--color-primario);
+}
+
+.botonLogout {
+    background-color: var(--color-error);
+    color: var(--color-blanco);
+    padding: var(--spacing-sm) var(--spacing-md);
+    border-radius: var(--border-radius-md);
+    font-weight: var(--font-weight-medium);
+    transition: background-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.botonLogout:hover {
+    background-color: #dc2626;
+    transform: translateY(-2px);
+}
+
+/* Área Principal */
+.contenidoPrincipal {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xl);
+}
+
+/* Sección de Bienvenida */
+.bienvenida {
+    background: linear-gradient(135deg, var(--color-primario) 0%, #764ba2 100%);
+    color: var(--color-blanco);
+    padding: var(--spacing-2xl);
+    border-radius: var(--border-radius-lg);
+    box-shadow: var(--shadow-lg);
+    text-align: center;
+}
+
+.bienvenida h2 {
+    color: var(--color-blanco);
+    margin-bottom: var(--spacing-sm);
+    font-size: var(--font-size-3xl);
+}
+
+.bienvenida p {
+    font-size: var(--font-size-lg);
+    opacity: 0.9;
+    margin: 0;
+}
+
+/* Tarjetas de Información */
+.seccionUsuario, .seccionFutura {
+    background-color: var(--color-blanco);
+    padding: var(--spacing-xl);
+    border-radius: var(--border-radius-lg);
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--color-gris-100);
+}
+
+.seccionUsuario h3, .seccionFutura h3 {
+    color: var(--color-gris-800);
+    border-bottom: 2px solid var(--color-primario-claro);
+    padding-bottom: var(--spacing-sm);
+    margin-bottom: var(--spacing-md);
+}
+
+.tarjetaInfo p {
+    margin-bottom: var(--spacing-sm);
+    color: var(--color-gris-700);
+    font-size: var(--font-size-base);
+}
+
+.tarjetaInfo strong {
+    color: var(--color-gris-900);
+    margin-right: var(--spacing-xs);
+}
+
+.seccionFutura p {
+    color: var(--color-gris-600);
+    font-style: italic;
+}
+
+/* Pie de Página */
+.piePagina {
+    text-align: center;
+    padding: var(--spacing-xl) 0 var(--spacing-md);
+    color: var(--color-gris-500);
+    font-size: var(--font-size-sm);
+    margin-top: auto;
+}
+
+/* Responsivo para Dashboard */
+@media (max-width: 768px) {
+    .encabezado {
+        flex-direction: column;
+        gap: var(--spacing-md);
+    }
+    
+    .menuNav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: var(--spacing-md);
+    }
+    
+    .bienvenida {
+        padding: var(--spacing-xl) var(--spacing-md);
+    }
+}

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="description" content="Crea tu cuenta de usuario" />
+    <title>Crear Cuenta | Sistema de Autenticación</title>
+
+    <!-- Scripts -->
+    <script src="../config.js"></script>
+    <script src="../javascript/utils.js"></script>
+    <script src="../javascript/validaciones.js"></script>
+    <script src="../javascript/almacenamiento.js"></script>
+    <script src="../javascript/autenticacion.js"></script>
+    <script src="../javascript/crearCuenta.js"></script>
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="../css/variables.css" />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/acceder-crear.css" />
+    <link rel="stylesheet" href="../css/auth.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <main class="contenedorAuth">
+      <section class="tarjetaAuth">
+        <div class="encabezadoAuth">
+          <h1 class="tituloAuth">Crear Cuenta</h1>
+          <p class="subtituloAuth">Completa tus datos para registrarte</p>
+        </div>
+
+        <form id="formularioRegistro" class="formularioAuth">
+          
+          <!-- Campo Nombre -->
+          <div class="campoGrupo">
+            <label for="nombre" class="campoEtiqueta">Nombre completo</label>
+            <input
+              type="text"
+              id="nombre"
+              name="nombre"
+              class="campoInput"
+              placeholder="Juan Pérez"
+              autocomplete="name"
+              required
+              minlength="3"
+            />
+            <div class="campoError" id="errorNombre"></div>
+          </div>
+
+          <!-- Campo Email -->
+          <div class="campoGrupo">
+            <label for="email" class="campoEtiqueta">Correo electrónico</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              class="campoInput"
+              placeholder="usuario@ejemplo.com"
+              autocomplete="email"
+              required
+            />
+            <div class="campoError" id="errorEmail"></div>
+          </div>
+
+          <!-- Campo Contraseña -->
+          <div class="campoGrupo">
+            <label for="contrasena" class="campoEtiqueta">Contraseña</label>
+            <div class="campoContrasenaWrapper">
+              <input
+                type="password"
+                id="contrasena"
+                name="contrasena"
+                class="campoInput"
+                placeholder="••••••"
+                autocomplete="new-password"
+                required
+                minlength="8"
+              />
+              <button
+                type="button"
+                id="botonMostrarContrasena"
+                class="botonMostrarContrasena"
+                aria-label="Mostrar contraseña"
+              >
+                👁️
+              </button>
+            </div>
+            <div class="campoError" id="errorContrasena"></div>
+          </div>
+
+          <!-- Campo Confirmar Contraseña -->
+          <div class="campoGrupo">
+            <label for="confirmarContrasena" class="campoEtiqueta">Confirmar contraseña</label>
+            <div class="campoContrasenaWrapper">
+              <input
+                type="password"
+                id="confirmarContrasena"
+                name="confirmarContrasena"
+                class="campoInput"
+                placeholder="••••••"
+                autocomplete="new-password"
+                required
+                minlength="8"
+              />
+              <button
+                type="button"
+                id="botonMostrarConfirmacion"
+                class="botonMostrarContrasena"
+                aria-label="Mostrar contraseña"
+              >
+                👁️
+              </button>
+            </div>
+            <div class="campoError" id="errorConfirmarContrasena"></div>
+          </div>
+
+          <!-- Botón de envío -->
+          <button type="submit" id="botonRegistrar" class="botonPrimario">
+            Registrar cuenta
+          </button>
+
+          <!-- Contenedor para mensajes de error/éxito -->
+          <div id="mensajeGlobal" class="mensajeGlobal"></div>
+        </form>
+
+        <div class="enlaceRegistro">
+          <p>
+            ¿Ya tienes una cuenta? <a href="acceder.html">Inicia sesión aquí</a>
+          </p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,96 @@
+/* Estilos Responsivos
+ * Media queries para diferentes tamaños de pantalla
+ */
+
+/* Mobile First - Hasta 640px */
+@media (max-width: 640px) {
+  html {
+    font-size: 14px;
+  }
+
+  h1 {
+    font-size: var(--font-size-3xl);
+  }
+
+  h2 {
+    font-size: var(--font-size-2xl);
+  }
+
+  h3 {
+    font-size: var(--font-size-xl);
+  }
+
+  .contenedor {
+    padding: 0 var(--spacing-sm);
+  }
+
+  /* Formularios más compactos */
+  input,
+  textarea,
+  select,
+  button {
+    padding: var(--spacing-sm) var(--spacing-sm);
+  }
+}
+
+/* Tablets - 641px a 1024px */
+@media (min-width: 641px) and (max-width: 1024px) {
+  .contenedor {
+    padding: 0 var(--spacing-lg);
+  }
+}
+
+/* Desktop - 1025px en adelante */
+@media (min-width: 1025px) {
+  .contenedor {
+    padding: 0 var(--spacing-xl);
+  }
+}
+
+/* Landscape orientation */
+@media (orientation: landscape) and (max-height: 600px) {
+  body {
+    overflow-y: auto;
+  }
+
+  h1 {
+    font-size: var(--font-size-2xl);
+  }
+
+  p {
+    margin-bottom: var(--spacing-sm);
+  }
+}
+
+/* Modo oscuro (si se implementa en el futuro) */
+@media (prefers-color-scheme: dark) {
+  /* Aquí iríamos los estilos para modo oscuro */
+}
+
+/* Reduce motion para usuarios que lo prefieren */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Pantallas pequeñas en vertical */
+@media (max-width: 480px) {
+  h1 {
+    font-size: var(--font-size-2xl);
+  }
+
+  .contenedor {
+    padding: 0 var(--spacing-sm);
+  }
+
+  input,
+  textarea,
+  select {
+    font-size: 16px; /* Previene zoom en iOS */
+  }
+}

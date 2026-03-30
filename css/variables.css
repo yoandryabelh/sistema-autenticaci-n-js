@@ -1,0 +1,94 @@
+/**
+ * Variables CSS Globales
+ * Colores, tamaños, tipografía y espaciado
+ */
+
+:root {
+  /* Colores Primarios */
+  --color-primario: #3b82f6;
+  --color-primario-oscuro: #1e40af;
+  --color-primario-claro: #dbeafe;
+  
+  /* Colores Secundarios */
+  --color-secundario: #10b981;
+  --color-secundario-oscuro: #047857;
+  --color-secundario-claro: #d1fae5;
+  
+  /* Colores de Estados */
+  --color-error: #ef4444;
+  --color-error-claro: #fee2e2;
+  --color-exito: #10b981;
+  --color-exito-claro: #d1fae5;
+  --color-advertencia: #f59e0b;
+  --color-advertencia-claro: #fef3c7;
+  --color-info: #0ea5e9;
+  --color-info-claro: #cffafe;
+  
+  /* Colores Neutrales */
+  --color-blanco: #ffffff;
+  --color-negro: #000000;
+  --color-gris-50: #f9fafb;
+  --color-gris-100: #f3f4f6;
+  --color-gris-200: #e5e7eb;
+  --color-gris-300: #d1d5db;
+  --color-gris-400: #9ca3af;
+  --color-gris-500: #6b7280;
+  --color-gris-600: #4b5563;
+  --color-gris-700: #374151;
+  --color-gris-800: #1f2937;
+  --color-gris-900: #111827;
+  
+  /* Tipografía */
+  --font-family-base: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+  --font-family-mono: 'Courier New', 'Courier', monospace;
+  
+  --font-size-xs: 0.75rem;     /* 12px */
+  --font-size-sm: 0.875rem;    /* 14px */
+  --font-size-base: 1rem;      /* 16px */
+  --font-size-lg: 1.125rem;    /* 18px */
+  --font-size-xl: 1.25rem;     /* 20px */
+  --font-size-2xl: 1.5rem;     /* 24px */
+  --font-size-3xl: 1.875rem;   /* 30px */
+  --font-size-4xl: 2.25rem;    /* 36px */
+  
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  
+  /* Espaciado */
+  --spacing-xs: 0.25rem;    /* 4px */
+  --spacing-sm: 0.5rem;     /* 8px */
+  --spacing-md: 1rem;       /* 16px */
+  --spacing-lg: 1.5rem;     /* 24px */
+  --spacing-xl: 2rem;       /* 32px */
+  --spacing-2xl: 3rem;      /* 48px */
+  --spacing-3xl: 4rem;      /* 64px */
+  
+  /* Bordes */
+  --border-radius-sm: 0.25rem;   /* 4px */
+  --border-radius-md: 0.5rem;    /* 8px */
+  --border-radius-lg: 1rem;      /* 16px */
+  --border-radius-xl: 1.5rem;    /* 24px */
+  --border-radius-full: 9999px;
+  
+  /* Sombras */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+  --shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  
+  /* Transiciones */
+  --transition-fast: 150ms ease-in-out;
+  --transition-normal: 300ms ease-in-out;
+  --transition-smooth: 500ms ease-in-out;
+  
+  /* Z-index */
+  --z-backdrop: 1000;
+  --z-modal: 1050;
+  --z-dropdown: 1100;
+  --z-sticky: 1200;
+  --z-fixed: 1300;
+}

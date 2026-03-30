@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="description" content="Inicia sesión en tu cuenta" />
+    <title>Iniciar Sesión | Sistema de Autenticación</title>
+
+    <!-- Scripts -->
+    <script src="../config.js"></script>
+    <script src="../javascript/utils.js"></script>
+    <script src="../javascript/validaciones.js"></script>
+    <script src="../javascript/almacenamiento.js"></script>
+    <script src="../javascript/autenticacion.js"></script>
+    <script src="../javascript/acceder.js"></script>
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="../css/variables.css" />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/acceder-crear.css" />
+    <link rel="stylesheet" href="../css/auth.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <main class="contenedorAuth">
+      <section class="tarjetaAuth">
+        <div class="encabezadoAuth">
+          <h1 class="tituloAuth">Iniciar Sesión</h1>
+          <p class="subtituloAuth">Ingresa tus credenciales para acceder</p>
+        </div>
+
+        <form id="formularioLogin" class="formularioAuth">
+          <!-- Campo Email -->
+          <div class="campoGrupo">
+            <label for="email" class="campoEtiqueta">Correo electrónico</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              class="campoInput"
+              placeholder="usuario@ejemplo.com"
+              autocomplete="email"
+              required
+            />
+            <div class="campoError" id="errorEmail"></div>
+          </div>
+
+          <!-- Campo Contraseña -->
+          <div class="campoGrupo">
+            <label for="contrasena" class="campoEtiqueta">Contraseña</label>
+            <div class="campoContrasenaWrapper">
+              <input
+                type="password"
+                id="contrasena"
+                name="contrasena"
+                class="campoInput"
+                placeholder="••••••"
+                autocomplete="current-password"
+                required
+              />
+              <button
+                type="button"
+                id="botonMostrarContrasena"
+                class="botonMostrarContrasena"
+                aria-label="Mostrar contraseña"
+              >
+                👁️
+              </button>
+            </div>
+            <div class="campoError" id="errorContrasena"></div>
+          </div>
+
+          <!-- Recordar sesión -->
+          <div class="recordarSesion">
+            <input type="checkbox" id="recordarSesion" name="recordarSesion" />
+            <label for="recordarSesion">Recordar mi sesión</label>
+          </div>
+
+          <!-- Botón de envío -->
+          <button type="submit" id="botonEnviar" class="botonPrimario">
+            Iniciar sesión
+          </button>
+
+          <!-- Contenedor para mensajes de error/éxito -->
+          <div id="mensajeGlobal" class="mensajeGlobal"></div>
+        </form>
+
+        <div class="enlaceRegistro">
+          <p>
+            ¿No tienes una cuenta? <a href="crearCuenta.html">Regístrate aquí</a>
+          </p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
